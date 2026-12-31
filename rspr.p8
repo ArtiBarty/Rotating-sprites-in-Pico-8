@@ -55,7 +55,7 @@ end
 
 --basic draw rotated sprite
 --uses raw sin & cos approach
---77 tokens
+--109 tokens
 
 --n   = sprite number
 --x,y = coords
@@ -137,7 +137,7 @@ end
 --uses a second pass
 --fills in gaps with fractions
 --very slow
---83 tokens
+--104 tokens
 function rspr2(nx,ny,x,y,a,w,h)
 	--optional params
 	w=w or 1
@@ -187,7 +187,7 @@ end
 --a bit more chaotic
 --quite fast - ig?
 --but cool!!
---142 tokens + helper funcs
+--187 tokens + helper funcs
 function shspr(n,x,y,a,w,h)
 	--optional params
 	w=w or 1
